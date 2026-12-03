@@ -1,4 +1,5 @@
 # Week1 实验报告
+https://github.com/x13530913009-star/work_2024020205/tree/e65d574ccbcc33841d02e85189a583dfc08de4ca/team5_%E8%82%96%E6%89%AC_week1/doc.
 ## 1. 实验任务
 本次实验完成三项必做任务：
 1. 完成Ubuntu20.04 系统安装，实现双系统启动切换，保存对应实验截图。
